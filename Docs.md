@@ -1,5 +1,3 @@
-**# Welcome to the InvoiceApp wiki!**
-
 # InvoiceApp ver1.0
 
 PPES Project - invoicing app for taxi drivers
