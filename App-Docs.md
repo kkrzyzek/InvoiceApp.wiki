@@ -20,12 +20,6 @@ PPES Project - invoicing app for taxi drivers
 <img src="https://github.com/kkrzyzek/InvoiceApp/blob/master/Screenshot_2019-05-19-22-48-22-655_com.google.android.apps.docs.png" width="300"/>
 </p>
 
-## Example Class Diagrams (UMLs)
-<p float="left">
-<img src="https://github.com/kkrzyzek/InvoiceApp/blob/master/umlInvoice.bmp" height="500"/>
-<img src="https://github.com/kkrzyzek/InvoiceApp/blob/master/umlData.bmp" width="500"/>
-</p>
-
 ## Libraries
 
 * [iText](https://github.com/itext) - pdf generation
