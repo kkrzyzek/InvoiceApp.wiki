@@ -4,11 +4,11 @@ PPES Project - invoicing app for taxi drivers
 
 
 ## About
-App functionalities:
-*creating default seller
-*invoicing
-*invoices list - ability to delete invoice
-*export to .pdf
+**App functionalities:<br>**
+* creating default seller<br>
+* invoicing<br>
+* invoices list - ability to delete invoice<br>
+* export to .pdf<br>
 
 ### Screenshots
 <p float="left">
@@ -22,8 +22,8 @@ App functionalities:
 
 ## Example Class Diagrams (UMLs)
 <p float="left">
-<img src="https://github.com/kkrzyzek/InvoiceApp/blob/master/umlInvoice.bmp" height="300"/>
-<img src="https://github.com/kkrzyzek/InvoiceApp/blob/master/umlData.bmp" width="300"/>
+<img src="https://github.com/kkrzyzek/InvoiceApp/blob/master/umlInvoice.bmp" height="500"/>
+<img src="https://github.com/kkrzyzek/InvoiceApp/blob/master/umlData.bmp" width="500"/>
 </p>
 
 ## Libraries
