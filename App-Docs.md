@@ -1,8 +1,6 @@
 # InvoiceApp ver1.0
 
 PPES Project - invoicing app for taxi drivers<br>
-**[How to build&run app](https://developer.android.com/studio/run)**
-
 
 ## About
 **App functionalities:<br>**
