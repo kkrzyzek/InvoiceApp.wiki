@@ -9,4 +9,4 @@
  <img src="https://raw.githubusercontent.com/kkrzyzek/InvoiceApp/master/seqDiag.png" width="500"/>
  Add Invoice
 <br>
-<img src="https://raw.githubusercontent.com/kkrzyzek/InvoiceApp/master/seqDiag.png" width="500"/>
+<img src="https://raw.githubusercontent.com/kkrzyzek/InvoiceApp/master/seqdiag2.png" width="500"/>
