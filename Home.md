@@ -1,2 +1,3 @@
 Welcome to the InvoiceApp wiki!
-[javaDoc for project](https://kkrzyzek.github.io/InvoiceAppDoc/)
+<br>
+**[InvoiceApp javaDoc](https://kkrzyzek.github.io/InvoiceAppDoc/)**
